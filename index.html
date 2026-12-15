@@ -69,38 +69,10 @@
             <li>✔ Planos de piezas de cada máquina</li>
           </ul>
         </div>
-        <div class="hero__visual" aria-hidden="true">
-          <svg viewBox="0 0 400 360" class="bottles">
-            <defs>
-              <linearGradient id="g1" x1="0" x2="1">
-                <stop offset="0" stop-color="#cfe6fb"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#a9d0f2"/>
-              </linearGradient>
-              <linearGradient id="g2" x1="0" x2="1">
-                <stop offset="0" stop-color="#74acdf"/><stop offset=".5" stop-color="#b9dcf7"/><stop offset="1" stop-color="#4f8fcc"/>
-              </linearGradient>
-            </defs>
-            <!-- botella PET -->
-            <g class="b b1">
-              <rect x="70" y="40" width="36" height="20" rx="4" fill="#0b3d91"/>
-              <path d="M74 60h28v26c22 12 32 32 32 56v150a14 14 0 0 1-14 14H56a14 14 0 0 1-14-14V142c0-24 10-44 32-56z" fill="url(#g1)" stroke="#74acdf" stroke-width="3"/>
-              <rect x="44" y="170" width="88" height="56" fill="#0b3d91" opacity=".9"/>
-              <text x="88" y="204" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">PET</text>
-            </g>
-            <!-- bidón PEAD -->
-            <g class="b b2">
-              <rect x="226" y="70" width="34" height="18" rx="4" fill="#f6b40e"/>
-              <path d="M230 88h26v18h50a16 16 0 0 1 16 16v168a14 14 0 0 1-14 14H186a14 14 0 0 1-14-14V122a16 16 0 0 1 16-16h42z" fill="url(#g2)" stroke="#0b3d91" stroke-width="3"/>
-              <path d="M282 112h24v40h-24z" fill="none" stroke="#0b3d91" stroke-width="6" stroke-linejoin="round"/>
-              <text x="247" y="230" text-anchor="middle" fill="#0b3d91" font-size="16" font-weight="800">PEAD</text>
-            </g>
-            <!-- frasco PP -->
-            <g class="b b3">
-              <rect x="332" y="196" width="50" height="16" rx="4" fill="#0b3d91"/>
-              <rect x="328" y="212" width="58" height="92" rx="12" fill="#fff" stroke="#74acdf" stroke-width="3"/>
-              <text x="357" y="264" text-anchor="middle" fill="#0b3d91" font-size="13" font-weight="800">PP</text>
-            </g>
-          </svg>
-        </div>
+        <figure class="hero__photo">
+          <img src="img/sopladora-pet-hero.jpg" width="1280" height="829" alt="Sopladora PET automática de estirado-soplado instalada en una planta de envasado">
+          <figcaption>Sopladora PET automática en una línea de envasado</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -150,37 +122,48 @@
         </div>
         <div class="grid grid--3">
           <article class="card">
-            <div class="card__icon">🧴</div>
+            <div class="card__media"><img src="img/sopladora-pet.jpg" width="500" height="324" loading="lazy" alt="Sopladora PET automática de gran producción"></div>
             <h3>Sopladoras</h3>
             <p>Sopladoras PET de estirado-soplado y sopladoras de extrusión-soplado para PEAD y PP. Equipos semiautomáticos y automáticos, de una o varias cavidades.</p>
             <ul class="specs"><li>Botellas, bidones y frascos</li><li>Moldes a pedido del proveedor</li></ul>
           </article>
           <article class="card">
-            <div class="card__icon">🏭</div>
+            <div class="card__media"><img src="img/extrusoras.jpg" width="500" height="308" loading="lazy" alt="Extrusoras de plástico en un taller de producción"></div>
             <h3>Extrusoras</h3>
             <p>Extrusoras de monohusillo y doble husillo para film, tubos, perfiles, lámina y reciclado, con sus cabezales y equipos aguas abajo.</p>
             <ul class="specs"><li>Film, tubo, perfil y lámina</li><li>Líneas de reciclado y peletizado</li></ul>
           </article>
           <article class="card">
-            <div class="card__icon">📦</div>
+            <div class="card__media"><img src="img/linea-envasado.jpg" width="500" height="669" loading="lazy" alt="Línea de envasado con transportadores de botellas"></div>
             <h3>Packaging general</h3>
             <p>Llenadoras, tapadoras, etiquetadoras, encajonadoras, termocontraíbles y envolvedoras para completar la línea de envasado.</p>
             <ul class="specs"><li>Envasado y etiquetado</li><li>Embalaje secundario</li></ul>
           </article>
           <article class="card">
-            <div class="card__icon">🪣</div>
+            <div class="card__media card__media--draw" aria-hidden="true">
+              <svg viewBox="0 0 200 130"><g fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round">
+                <path d="M20 112h160"/><path d="M58 40h14v8h16a8 8 0 0 1 8 8v52H44V56a8 8 0 0 1 8-8h6z"/><path d="M80 56h10v22H80" stroke="#f6b40e" stroke-width="5"/>
+                <path d="M118 40h14v8h16a8 8 0 0 1 8 8v52h-52V56a8 8 0 0 1 8-8h6z" opacity=".6"/>
+                <path d="M85 18v22M78 33l7 7 7-7" stroke="#f6b40e"/></g></svg>
+            </div>
             <h3>Colocadoras de asas</h3>
             <p>Equipos para colocar asas en bidones y botellas PET de gran volumen, sincronizados con la sopladora o en estación independiente.</p>
             <ul class="specs"><li>Asas plásticas a presión</li><li>Integración en línea</li></ul>
           </article>
           <article class="card">
-            <div class="card__icon">🔄</div>
+            <div class="card__media card__media--draw" aria-hidden="true">
+              <svg viewBox="0 0 200 130"><g fill="none" stroke="#fff" stroke-width="3">
+                <circle cx="70" cy="65" r="48"/><circle cx="70" cy="65" r="14" stroke="#f6b40e"/>
+                <g stroke-linecap="round"><path d="M50 30l8 6M90 32l-6 8M38 70l10-2M100 82l-10-6M60 102l4-10"/></g>
+                <path d="M118 65h70M118 50h70M118 80h70" opacity=".5"/>
+                <g fill="#fff" stroke="none"><rect x="126" y="56" width="10" height="18" rx="3"/><rect x="146" y="56" width="10" height="18" rx="3"/><rect x="166" y="56" width="10" height="18" rx="3"/></g></g></svg>
+            </div>
             <h3>Ordenadores de envases</h3>
             <p>Acomodadores y posicionadores de envases que reciben el producto a granel y lo entregan orientado y en fila a la siguiente máquina.</p>
             <ul class="specs"><li>Posicionadores rotativos</li><li>Mesas de acumulación</li></ul>
           </article>
           <article class="card">
-            <div class="card__icon">🚚</div>
+            <div class="card__media"><img src="img/paletizador.jpg" width="500" height="334" loading="lazy" alt="Paletizador en línea al final de una línea de producción"></div>
             <h3>Finales de línea</h3>
             <p>Transportadores, paletizadoras, envolvedoras de pallets y sistemas de embolsado para que el envase salga listo para despachar.</p>
             <ul class="specs"><li>Paletizado y estrechado</li><li>Embolsado de envases vacíos</li></ul>
@@ -330,6 +313,19 @@
         <a href="mailto:ventas@sopladorasargentinas.com.ar">ventas@sopladorasargentinas.com.ar</a>
         <a href="tel:+5400000000000">+54 (000) 000-0000</a>
       </div>
+    </div>
+    <div class="container footer__credits">
+      <details>
+        <summary>Créditos de imágenes</summary>
+        <p>Fotos de Wikimedia Commons, usadas bajo sus licencias. Son ilustrativas: los equipos que importamos pueden ser de otras marcas.</p>
+        <ul>
+          <li>Sopladora PET: <a href="https://commons.wikimedia.org/wiki/File:Contiform_S14.jpg" target="_blank" rel="noopener">Krones</a>, CC BY-SA 3.0</li>
+          <li>Extrusoras: <a href="https://commons.wikimedia.org/wiki/File:Extruders.jpg" target="_blank" rel="noopener">Cjp24</a>, CC BY-SA 3.0</li>
+          <li>Línea de envasado: <a href="https://commons.wikimedia.org/wiki/File:Bottling_line_operation_at_Columbia_Crest.jpg" target="_blank" rel="noopener">Agne27</a>, CC BY-SA 3.0</li>
+          <li>Paletizador: <a href="https://commons.wikimedia.org/wiki/File:In-line_Palletizer_by_OCME_S.r.L.jpg" target="_blank" rel="noopener">Bc507</a>, CC BY-SA 3.0</li>
+        </ul>
+        <p>Licencias: <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</p>
+      </details>
     </div>
     <div class="container footer__bottom">
       <span>© <span id="year"></span> Sopladoras Argentinas. Todos los derechos reservados.</span>
