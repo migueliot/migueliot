@@ -70,8 +70,8 @@ h1, h2, h3, h4 { line-height: 1.2; }
 /* Stats */
 .stats { background: var(--blue); color: #fff; padding: 2.5rem 0; }
 .stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; text-align: center; }
-.stat__num { display: block; font-size: 2.4rem; font-weight: 800; }
-.stat__num::before { content: "+"; color: var(--sun); }
+
+.stat__big { display: block; font-size: 1.6rem; font-weight: 800; margin-bottom: .3rem; border-bottom: 3px solid var(--sun); padding-bottom: .3rem; width: fit-content; margin-inline: auto; }
 .stat__label { color: #cfe0f5; font-size: .95rem; }
 
 /* Secciones */
